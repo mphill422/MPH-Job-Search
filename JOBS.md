@@ -1,4 +1,4 @@
-# Medical Sales & Client Roles (IC) - 2026-11-29
+# Medical Sales & Client Roles (IC) - 2026-12-01
 
 **27 matching roles** across 22 live boards
 
@@ -13,6 +13,7 @@
 ## BillionToOne
 - [Oncology Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4481121005) — Remote
 - [Prenatal Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4752788005) — East Bay, CA
+- [Prenatal Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4759255005) — Northeast Houston, TX
 - [Prenatal Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4747904005) — South Tampa, FL
 - [Prenatal Senior Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4747894005) — Remote
 
@@ -49,9 +50,6 @@
 ## Rula
 - [Provider Account Executive - Psych](https://jobs.ashbyhq.com/rula/d98fd42b-087b-4e5e-863c-fbd088585788) — Remote - United States; Remote
 - [Provider Account Executive - Therapy](https://jobs.ashbyhq.com/rula/ed0fdad9-19c2-442a-a65c-d1120bf6e1e4) — Remote - United States; Remote
-
-## SonderMind
-- [Account Manager, Health Plans](https://jobs.ashbyhq.com/Sondermind/483a790a-80ab-4cb0-9df6-bea8fd765e6d) — Denver, CO; Dallas; Georgia; Jacksonville; Denver; Remote
 
 ## Weave
 - [Sr Account Executive, Mid Market & Enterprise](https://jobs.ashbyhq.com/weave/61331714-b481-45f0-9a82-653e6965c23f) — US Remote; Remote
