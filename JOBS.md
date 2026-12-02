@@ -1,6 +1,6 @@
-# Medical Sales & Client Roles (IC) - 2026-12-01
+# Medical Sales & Client Roles (IC) - 2026-12-02
 
-**27 matching roles** across 22 live boards
+**28 matching roles** across 22 live boards
 
 
 ## Adaptive Biotechnologies
@@ -28,6 +28,7 @@
 - [Senior Account Executive - West](https://job-boards.greenhouse.io/garnerhealth/jobs/6132228004) — Remote
 
 ## GeneDx
+- [Inside Sales Representative ](https://genedx.com/careers/openings?gh_jid=4759745005) — Remote
 - [Regional Account Executive - Prenatal (Upper West)](https://genedx.com/careers/openings?gh_jid=4757429005) — Remote
 - [Regional Account Executive - Specialty (Omaha/Iowa)](https://genedx.com/careers/openings?gh_jid=4754348005) — Remote
 - [Regional Account Executive - Specialty (Western MA, CT, RI)](https://genedx.com/careers/openings?gh_jid=4754558005) — Remote
