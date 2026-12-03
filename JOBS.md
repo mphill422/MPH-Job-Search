@@ -1,6 +1,6 @@
-# Medical Sales & Client Roles (IC) - 2026-12-02
+# Medical Sales & Client Roles (IC) - 2026-12-03
 
-**28 matching roles** across 22 live boards
+**26 matching roles** across 22 live boards
 
 
 ## Adaptive Biotechnologies
@@ -14,7 +14,6 @@
 - [Oncology Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4481121005) — Remote
 - [Prenatal Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4752788005) — East Bay, CA
 - [Prenatal Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4759255005) — Northeast Houston, TX
-- [Prenatal Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4747904005) — South Tampa, FL
 - [Prenatal Senior Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4747894005) — Remote
 
 ## Elation Health
@@ -23,7 +22,6 @@
 - [Enterprise Customer Success Manager](https://www.elationhealth.com/about-us/careers/?gh_jid=8128196) — US- Remote
 
 ## Garner Health
-- [Account Executive - Northeast](https://job-boards.greenhouse.io/garnerhealth/jobs/6132265004) — Remote
 - [Senior Account Executive - Northeast](https://job-boards.greenhouse.io/garnerhealth/jobs/6132204004) — Remote
 - [Senior Account Executive - West](https://job-boards.greenhouse.io/garnerhealth/jobs/6132228004) — Remote
 
