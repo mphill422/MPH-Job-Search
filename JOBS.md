@@ -1,6 +1,6 @@
-# Medical Sales & Client Roles (IC) - 2026-12-03
+# Medical Sales & Client Roles (IC) - 2026-12-04
 
-**26 matching roles** across 22 live boards
+**25 matching roles** across 22 live boards
 
 
 ## Adaptive Biotechnologies
@@ -18,7 +18,6 @@
 
 ## Elation Health
 - [Account Executive, Small Group ](https://www.elationhealth.com/about-us/careers/?gh_jid=5678371) — US-Remote
-- [Customer Success Manager, Small Group](https://www.elationhealth.com/about-us/careers/?gh_jid=8042686) — US- Remote
 - [Enterprise Customer Success Manager](https://www.elationhealth.com/about-us/careers/?gh_jid=8128196) — US- Remote
 
 ## Garner Health
