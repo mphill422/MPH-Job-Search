@@ -1,4 +1,4 @@
-# Medical Sales & Client Roles (IC) - 2026-12-06
+# Medical Sales & Client Roles (IC) - 2026-12-08
 
 **25 matching roles** across 22 live boards
 
@@ -11,6 +11,7 @@
 - [Account Executive, Enterprise](https://jobs.ashbyhq.com/assorthealth/8f35b822-e49a-4ccb-bab4-e464e01bc1b0) — San Francisco; Remote
 
 ## BillionToOne
+- [Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4761334005) — Jacksonville South, FL
 - [Oncology Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4481121005) — Remote
 - [Prenatal Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4752788005) — East Bay, CA
 - [Prenatal Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4759255005) — Northeast Houston, TX
@@ -28,7 +29,6 @@
 - [Inside Sales Representative ](https://genedx.com/careers/openings?gh_jid=4759745005) — Remote
 - [Regional Account Executive - Prenatal (Upper West)](https://genedx.com/careers/openings?gh_jid=4757429005) — Remote
 - [Regional Account Executive - Specialty (Omaha/Iowa)](https://genedx.com/careers/openings?gh_jid=4754348005) — Remote
-- [Regional Account Executive - Specialty (Western MA, CT, RI)](https://genedx.com/careers/openings?gh_jid=4754558005) — Remote
 
 ## Headway
 - [Account Executive](https://jobs.ashbyhq.com/headway/f7794bf8-8f23-41e2-b044-b38bedb0a97a) — Remote; Remote
@@ -36,6 +36,7 @@
 ## Maven Clinic
 - [Senior Associate, Client Success](https://job-boards.greenhouse.io/mavenclinic/jobs/8929932002) — New York, NY; Remote, US (Hub cities)
 - [Senior Client Success Manager](https://job-boards.greenhouse.io/mavenclinic/jobs/8657117002) — Remote
+- [Senior Revenue Operations Analyst](https://job-boards.greenhouse.io/mavenclinic/jobs/8974297002) — New York, New York, United States
 
 ## Natera
 - [Account Sales Representative-Orlando East ](https://job-boards.greenhouse.io/natera/jobs/6237031004) — Orlando, FL
@@ -46,7 +47,6 @@
 - [Enterprise Customer Success Manager](https://jobs.ashbyhq.com/openloophealth/64818efb-3cf2-4e6e-a986-213882bc7c9a) — United States - Remote; Remote
 
 ## Rula
-- [Provider Account Executive - Psych](https://jobs.ashbyhq.com/rula/d98fd42b-087b-4e5e-863c-fbd088585788) — Remote - United States; Remote
 - [Provider Account Executive - Therapy](https://jobs.ashbyhq.com/rula/ed0fdad9-19c2-442a-a65c-d1120bf6e1e4) — Remote - United States; Remote
 
 ## Weave
