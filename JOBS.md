@@ -1,6 +1,6 @@
 # Medical Sales & Client Roles (IC) - 2026-12-08
 
-**25 matching roles** across 22 live boards
+**28 matching roles** across 22 live boards
 
 
 ## Adaptive Biotechnologies
@@ -12,6 +12,7 @@
 
 ## BillionToOne
 - [Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4761334005) — Jacksonville South, FL
+- [Oncology Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4761645005) — Gainesville, FL
 - [Oncology Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4481121005) — Remote
 - [Prenatal Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4752788005) — East Bay, CA
 - [Prenatal Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4759255005) — Northeast Houston, TX
@@ -22,6 +23,7 @@
 - [Enterprise Customer Success Manager](https://www.elationhealth.com/about-us/careers/?gh_jid=8128196) — US- Remote
 
 ## Garner Health
+- [Account Executive](https://job-boards.greenhouse.io/garnerhealth/jobs/6284080004) — Remote
 - [Senior Account Executive - Northeast](https://job-boards.greenhouse.io/garnerhealth/jobs/6132204004) — Remote
 - [Senior Account Executive - West](https://job-boards.greenhouse.io/garnerhealth/jobs/6132228004) — Remote
 
@@ -48,6 +50,9 @@
 
 ## Rula
 - [Provider Account Executive - Therapy](https://jobs.ashbyhq.com/rula/ed0fdad9-19c2-442a-a65c-d1120bf6e1e4) — Remote - United States; Remote
+
+## Tebra
+- [Account Executive, Customer Growth](https://job-boards.greenhouse.io/tebra/jobs/4761420005) — United States - Remote
 
 ## Weave
 - [Sr Account Executive, Mid Market & Enterprise](https://jobs.ashbyhq.com/weave/61331714-b481-45f0-9a82-653e6965c23f) — US Remote; Remote
