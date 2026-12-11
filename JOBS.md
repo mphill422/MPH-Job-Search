@@ -1,10 +1,11 @@
-# Medical Sales & Client Roles (IC) - 2026-12-10
+# Medical Sales & Client Roles (IC) - 2026-12-11
 
 **30 matching roles** across 22 live boards
 
 
 ## Adaptive Biotechnologies
 - [Account Manager (New Mexico)](https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8919656002) — Remote (WFH)
+- [Associate Client Manager](https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8964770002) — Remote (WFH)
 - [Revenue Operations Specialist](https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8944838002) — Remote (WFH)
 
 ## Assort Health
@@ -36,16 +37,15 @@
 - [Account Executive](https://jobs.ashbyhq.com/headway/f7794bf8-8f23-41e2-b044-b38bedb0a97a) — Remote; Remote
 
 ## Maven Clinic
+- [Client Success Operations Manager](https://job-boards.greenhouse.io/mavenclinic/jobs/8981446002) — New York, NY; Remote, US (Hub cities)
 - [Senior Associate, Client Success](https://job-boards.greenhouse.io/mavenclinic/jobs/8929932002) — New York, NY; Remote, US (Hub cities)
 - [Senior Client Success Manager](https://job-boards.greenhouse.io/mavenclinic/jobs/8657117002) — Remote
 - [Senior Revenue Operations Analyst](https://job-boards.greenhouse.io/mavenclinic/jobs/8974297002) — New York, NY; Remote, US (Hub cities)
 
 ## Natera
 - [Account Sales Representative-Orlando East ](https://job-boards.greenhouse.io/natera/jobs/6237031004) — Orlando, FL
-- [Associate Customer Success Manager, Oncology (Remote, West Coast)](https://job-boards.greenhouse.io/natera/jobs/6285121004) — US Remote
 
 ## OpenLoop Health
-- [Account Executive, SMB](https://jobs.ashbyhq.com/openloophealth/23eb8b12-b00b-4350-8b7b-ce93bfac2e7d) — United States - Remote; Remote
 - [Account Executive, SMB ](https://jobs.ashbyhq.com/openloophealth/13880125-7353-4797-baeb-4fd89f79f57b) — United States - Remote; Remote
 - [Enterprise Account Executive, Employer](https://jobs.ashbyhq.com/openloophealth/d88b2849-03e9-4609-8c77-9865ef736ed7) — United States - Remote; Remote
 - [Enterprise Customer Success Manager](https://jobs.ashbyhq.com/openloophealth/64818efb-3cf2-4e6e-a986-213882bc7c9a) — United States - Remote; Remote
