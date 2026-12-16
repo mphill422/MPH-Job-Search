@@ -1,4 +1,4 @@
-# Medical Sales & Client Roles (IC) - 2026-12-15
+# Medical Sales & Client Roles (IC) - 2026-12-16
 
 **29 matching roles** across 22 live boards
 
@@ -7,6 +7,9 @@
 - [Account Manager (New Mexico)](https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8919656002) — Remote (WFH)
 - [Associate Client Manager](https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8964770002) — Remote (WFH)
 - [Revenue Operations Specialist](https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8944838002) — Remote (WFH)
+
+## Aledade
+- [Revenue Operations Manager](https://jobs.lever.co/aledade/a14a6c65-d554-4721-a8b3-e46194f8f244) — Remote, United States
 
 ## Assort Health
 - [Account Executive, Enterprise](https://jobs.ashbyhq.com/assorthealth/8f35b822-e49a-4ccb-bab4-e464e01bc1b0) — San Francisco; Remote
@@ -37,7 +40,6 @@
 
 ## Maven Clinic
 - [Client Success Operations Manager](https://job-boards.greenhouse.io/mavenclinic/jobs/8981446002) — New York, NY; Remote, US (Hub cities)
-- [Senior Associate, Client Success](https://job-boards.greenhouse.io/mavenclinic/jobs/8929932002) — New York, NY; Remote, US (Hub cities)
 - [Senior Client Success Manager](https://job-boards.greenhouse.io/mavenclinic/jobs/8657117002) — Remote
 - [Senior Revenue Operations Analyst](https://job-boards.greenhouse.io/mavenclinic/jobs/8974297002) — New York, NY; Remote, US (Hub cities)
 
