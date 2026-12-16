@@ -28,6 +28,7 @@
 
 ## Garner Health
 - [Account Executive](https://job-boards.greenhouse.io/garnerhealth/jobs/6284080004) — Remote
+- [Client Success Executive, Jumbo Market  – Central/Midwest](https://job-boards.greenhouse.io/garnerhealth/jobs/6295944004) — Remote
 - [Senior Account Executive - Northeast](https://job-boards.greenhouse.io/garnerhealth/jobs/6132204004) — Remote
 - [Senior Account Executive - West](https://job-boards.greenhouse.io/garnerhealth/jobs/6132228004) — Remote
 
@@ -41,7 +42,6 @@
 ## Maven Clinic
 - [Client Success Operations Manager](https://job-boards.greenhouse.io/mavenclinic/jobs/8981446002) — New York, NY; Remote, US (Hub cities)
 - [Senior Client Success Manager](https://job-boards.greenhouse.io/mavenclinic/jobs/8657117002) — Remote
-- [Senior Revenue Operations Analyst](https://job-boards.greenhouse.io/mavenclinic/jobs/8974297002) — New York, NY; Remote, US (Hub cities)
 
 ## Natera
 - [Account Sales Representative-Orlando East ](https://job-boards.greenhouse.io/natera/jobs/6237031004) — Orlando, FL
