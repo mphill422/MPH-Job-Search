@@ -1,6 +1,6 @@
-# Medical Sales & Client Roles (IC) - 2026-12-16
+# Medical Sales & Client Roles (IC) - 2026-12-17
 
-**29 matching roles** across 22 live boards
+**28 matching roles** across 22 live boards
 
 
 ## Adaptive Biotechnologies
@@ -53,9 +53,6 @@
 
 ## Rula
 - [Provider Account Executive - Therapy](https://jobs.ashbyhq.com/rula/ed0fdad9-19c2-442a-a65c-d1120bf6e1e4) — Remote - United States; Remote
-
-## Tebra
-- [Account Executive, Customer Growth](https://job-boards.greenhouse.io/tebra/jobs/4761420005) — United States - Remote
 
 ## Weave
 - [Sr Account Executive, Mid Market & Enterprise](https://jobs.ashbyhq.com/weave/61331714-b481-45f0-9a82-653e6965c23f) — US Remote; Remote
