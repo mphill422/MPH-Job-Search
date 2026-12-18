@@ -1,10 +1,10 @@
-# Medical Sales & Client Roles (IC) - 2026-12-17
+# Medical Sales & Client Roles (IC) - 2026-12-18
 
-**28 matching roles** across 22 live boards
+**29 matching roles** across 22 live boards
 
 
 ## Adaptive Biotechnologies
-- [Account Manager (New Mexico)](https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8919656002) — Remote (WFH)
+- [Account Manager (Colorado/New Mexico)](https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8919656002) — Remote (WFH)
 - [Associate Client Manager](https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8964770002) — Remote (WFH)
 - [Revenue Operations Specialist](https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8944838002) — Remote (WFH)
 
@@ -12,13 +12,15 @@
 - [Revenue Operations Manager](https://jobs.lever.co/aledade/a14a6c65-d554-4721-a8b3-e46194f8f244) — Remote, United States
 
 ## Assort Health
-- [Account Executive, Enterprise](https://jobs.ashbyhq.com/assorthealth/8f35b822-e49a-4ccb-bab4-e464e01bc1b0) — San Francisco; Remote
+- [Account Executive, Enterprise](https://jobs.ashbyhq.com/assorthealth/8f35b822-e49a-4ccb-bab4-e464e01bc1b0) — San Francisco; New York; Remote
+- [Account Executive, Mid-Market](https://jobs.ashbyhq.com/assorthealth/4dd2f24c-93b0-430c-840d-49db7865f1ce) — San Francisco; New York; Remote
 
 ## BillionToOne
 - [Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4761334005) — Jacksonville South, FL
 - [Oncology Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4761645005) — Gainesville, FL
 - [Oncology Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4481121005) — Remote
 - [Prenatal Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4752788005) — East Bay, CA
+- [Prenatal Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4765550005) — Lakeland, FL
 - [Prenatal Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4759255005) — Northeast Houston, TX
 - [Prenatal Senior Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4747894005) — Remote
 
@@ -29,7 +31,6 @@
 ## Garner Health
 - [Account Executive](https://job-boards.greenhouse.io/garnerhealth/jobs/6284080004) — Remote
 - [Client Success Executive, Jumbo Market  – Central/Midwest](https://job-boards.greenhouse.io/garnerhealth/jobs/6295944004) — Remote
-- [Senior Account Executive - Northeast](https://job-boards.greenhouse.io/garnerhealth/jobs/6132204004) — Remote
 - [Senior Account Executive - West](https://job-boards.greenhouse.io/garnerhealth/jobs/6132228004) — Remote
 
 ## GeneDx
