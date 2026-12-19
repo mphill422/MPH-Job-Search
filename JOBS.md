@@ -1,11 +1,9 @@
-# Medical Sales & Client Roles (IC) - 2026-12-18
+# Medical Sales & Client Roles (IC) - 2026-12-19
 
-**29 matching roles** across 22 live boards
+**26 matching roles** across 22 live boards
 
 
 ## Adaptive Biotechnologies
-- [Account Manager (Colorado/New Mexico)](https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8919656002) — Remote (WFH)
-- [Associate Client Manager](https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8964770002) — Remote (WFH)
 - [Revenue Operations Specialist](https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8944838002) — Remote (WFH)
 
 ## Aledade
@@ -33,15 +31,12 @@
 - [Client Success Executive, Jumbo Market  – Central/Midwest](https://job-boards.greenhouse.io/garnerhealth/jobs/6295944004) — Remote
 - [Senior Account Executive - West](https://job-boards.greenhouse.io/garnerhealth/jobs/6132228004) — Remote
 
-## GeneDx
-- [Regional Account Executive - Prenatal (Upper West)](https://genedx.com/careers/openings?gh_jid=4757429005) — Remote
-- [Regional Account Executive - Specialty (Omaha/Iowa)](https://genedx.com/careers/openings?gh_jid=4754348005) — Remote
-
 ## Headway
 - [Account Executive](https://jobs.ashbyhq.com/headway/f7794bf8-8f23-41e2-b044-b38bedb0a97a) — Remote; Remote
 
 ## Maven Clinic
 - [Client Success Operations Manager](https://job-boards.greenhouse.io/mavenclinic/jobs/8981446002) — New York, NY; Remote, US (Hub cities)
+- [SMB Account Executive](https://job-boards.greenhouse.io/mavenclinic/jobs/8990966002) — Remote
 - [Senior Client Success Manager](https://job-boards.greenhouse.io/mavenclinic/jobs/8657117002) — Remote
 
 ## Natera
