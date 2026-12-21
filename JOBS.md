@@ -1,4 +1,4 @@
-# Medical Sales & Client Roles (IC) - 2026-12-20
+# Medical Sales & Client Roles (IC) - 2026-12-21
 
 **26 matching roles** across 22 live boards
 
