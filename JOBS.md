@@ -1,6 +1,6 @@
-# Medical Sales & Client Roles (IC) - 2026-12-21
+# Medical Sales & Client Roles (IC) - 2026-12-22
 
-**26 matching roles** across 22 live boards
+**25 matching roles** across 22 live boards
 
 
 ## Adaptive Biotechnologies
@@ -23,7 +23,6 @@
 - [Prenatal Senior Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4747894005) — Remote
 
 ## Elation Health
-- [Account Executive, Small Group ](https://www.elationhealth.com/about-us/careers/?gh_jid=5678371) — US-Remote
 - [Enterprise Customer Success Manager](https://www.elationhealth.com/about-us/careers/?gh_jid=8128196) — US- Remote
 
 ## Garner Health
