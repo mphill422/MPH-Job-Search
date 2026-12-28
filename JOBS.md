@@ -1,6 +1,6 @@
-# Medical Sales & Client Roles (IC) - 2026-12-27
+# Medical Sales & Client Roles (IC) - 2026-12-28
 
-**25 matching roles** across 22 live boards
+**24 matching roles** across 22 live boards
 
 
 ## Adaptive Biotechnologies
@@ -27,7 +27,6 @@
 
 ## Garner Health
 - [Account Executive](https://job-boards.greenhouse.io/garnerhealth/jobs/6284080004) — Remote
-- [Client Success Executive, Jumbo Market  – Central/Midwest](https://job-boards.greenhouse.io/garnerhealth/jobs/6295944004) — Remote
 - [Senior Account Executive - West](https://job-boards.greenhouse.io/garnerhealth/jobs/6132228004) — Remote
 
 ## Headway
