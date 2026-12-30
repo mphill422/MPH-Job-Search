@@ -1,10 +1,7 @@
-# Medical Sales & Client Roles (IC) - 2026-12-29
+# Medical Sales & Client Roles (IC) - 2026-12-30
 
-**25 matching roles** across 22 live boards
+**24 matching roles** across 22 live boards
 
-
-## Adaptive Biotechnologies
-- [Revenue Operations Specialist](https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8944838002) — Remote (WFH)
 
 ## Aledade
 - [Revenue Operations Manager](https://jobs.lever.co/aledade/a14a6c65-d554-4721-a8b3-e46194f8f244) — Remote, United States
