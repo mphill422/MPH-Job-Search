@@ -1,6 +1,6 @@
-# Medical Sales & Client Roles (IC) - 2026-12-30
+# Medical Sales & Client Roles (IC) - 2026-12-31
 
-**24 matching roles** across 22 live boards
+**23 matching roles** across 22 live boards
 
 
 ## Aledade
@@ -23,7 +23,6 @@
 - [Enterprise Customer Success Manager](https://www.elationhealth.com/about-us/careers/?gh_jid=8128196) — US- Remote
 
 ## Garner Health
-- [Account Executive](https://job-boards.greenhouse.io/garnerhealth/jobs/6284080004) — Remote
 - [Senior Account Executive - West](https://job-boards.greenhouse.io/garnerhealth/jobs/6132228004) — Remote
 - [Senior Client Success Manager, Gold](https://job-boards.greenhouse.io/garnerhealth/jobs/6308290004) — Remote
 
